@@ -8,7 +8,7 @@ tab1, tab2, tab3, tab4 = st.tabs(
 )
 
 # =====================================================
-# 1. LOGIC GATES  (your original gate functions)
+# 1. LOGIC GATES  (Your Original Gate Functions)
 # =====================================================
 def and_gate(a, b):
     return a and b
