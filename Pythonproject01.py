@@ -91,7 +91,7 @@ with tab2:
                 int(value, 2)  # checks the input is really binary
                 ones = ""
                 for bit in value:
-                    if bit == "0":          # FIX: was  bit==0  (a text "0" never equals the number 0)
+                    if bit == "0":          
                         ones += "1"
                     else:
                         ones += "0"
@@ -127,7 +127,7 @@ with tab3:
 
     if calc == "Voltage":
         i = st.number_input("Current (A)", value=0.0)
-        r = st.number_input("Resistance (ohms)", value=0.0)   # FIX: label said K'ohms but the maths uses ohms
+        r = st.number_input("Resistance (ohms)", value=0.0)  
         st.success(f"Voltage = {round(voltage(i, r), 3)} volts")
 
     elif calc == "Current":
@@ -170,7 +170,7 @@ with tab3:
         for k in range(int(n)):
             r = st.number_input(f"Resistance R{k+1}", value=0.0, key=f"s{k}")
             total += r
-        # FIX: in your code the print/return sat inside the for loop, so it stopped after R1
+    
         st.success(f"Total resistance: {total}")
 
     elif calc == "Resistance in parallel":
@@ -182,7 +182,7 @@ with tab3:
             if r == 0:
                 zero = True
             else:
-                total += 1 / r        # FIX: in your code this line sat after a break, so it never ran
+                total += 1 / r        
         if zero:
             st.error("Resistance cannot be zero!!")
         else:
