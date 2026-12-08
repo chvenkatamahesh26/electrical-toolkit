@@ -51,7 +51,7 @@ with tab1:
         st.table(rows)
 
 # =====================================================
-# 2. NUMBER SYSTEM CONVERTER
+# 2. NUMBER SYSTEM CONVERSION
 # =====================================================
 with tab2:
     st.header("Number System Converter")
