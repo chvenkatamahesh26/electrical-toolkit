@@ -104,7 +104,7 @@ with tab2:
             st.error("That value does not match the number system you chose.")
 
 # =====================================================
-# 3. OHM'S LAW
+# 3. OOHM'S LAW
 # =====================================================
 def voltage(current, resistance):
     return current * resistance
