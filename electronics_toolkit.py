@@ -65,7 +65,7 @@ def logic_gates():
                         if asking.lower()=="yes" or asking.lower()=="y":
                             print("===========OR GATE===========")
                             print("A B | Y")
-                            print("--------")
+                            print("---------")
                             for a in [0,1]:
                                 for b in [0,1]:
                                     print(a, b, "|" , or_gate(a,b))
